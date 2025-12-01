@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Foodie — Food Delivery</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style4.css" />
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <span class="logo" aria-hidden="true">🍽️</span>
+        <a href="#" class="brand-name">Foodie</a>
+      </div>
+      <nav class="primary-nav" aria-label="Primary">
+        <ul>
+          <li><a href="#categories">Categories</a></li>
+          <li><a href="#restaurants">Restaurants</a></li>
+          <li><a href="#offers">Offers</a></li>
+          <li><a href="#testimonials">Reviews</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="auth">
+        <a class="btn outline" href="#contact">Login</a>
+        <a class="btn solid" href="#contact">Sign up</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+   
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero-inner">
+        <article class="hero-copy">
+          <h1 id="hero-title">Delicious food, delivered to you</h1>
+          <p>Order from your favorite restaurants and get fresh meals at your door in minutes.</p>
+          <form class="search-bar" aria-label="Search restaurants or dishes">
+            <label class="visually-hidden" for="location">Location</label>
+            <input id="location" type="text" placeholder="Enter your location" required />
+            <label class="visually-hidden" for="category">Category</label>
+            <select id="category">
+              <option value="">All Categories</option>
+              <option>Pizza</option>
+              <option>Burger</option>
+              <option>Sushi</option>
+              <option>Indian</option>
+            </select>
+            <button class="btn solid" type="submit">Find Food</button>
+          </form>
+        </article>
+        <figure class="hero-media">
+          <img src="images/hero.svg" alt="Plates of tasty food on a table" />
+        </figure>
+      </div>
+    </section>
+
+    
+    <section id="categories" class="section" aria-labelledby="cat-title">
+      <div class="container">
+        <h2 id="cat-title">Browse by Category</h2>
+        <ul class="chip-list" role="list">
+          <li><button class="chip">Pizza</button></li>
+          <li><button class="chip">Burgers</button></li>
+          <li><button class="chip">Sushi</button></li>
+          <li><button class="chip">Indian</button></li>
+          <li><button class="chip">Desserts</button></li>
+          <li><button class="chip">Drinks</button></li>
+        </ul>
+      </div>
+    </section>
+
+    
+    <section id="restaurants" class="section" aria-labelledby="rest-title">
+      <div class="container">
+        <h2 id="rest-title">Featured Restaurants</h2>
+        <div class="card-grid">
+          <article class="card">
+            <img src="images/pizza.svg" alt="Pizza Palace restaurant banner" />
+            <div class="card-body">
+              <h3>Pizza Palace</h3>
+              <p>Italian • 30–40 mins • ★ 4.7</p>
+              <a class="btn ghost" href="#">View menu</a>
+            </div>
+          </article>
+          <article class="card">
+            <img src="images/burger.svg" alt="Burger Hub restaurant banner" />
+            <div class="card-body">
+              <h3>Burger Hub</h3>
+              <p>Fast Food • 20–30 mins • ★ 4.5</p>
+              <a class="btn ghost" href="#">View menu</a>
+            </div>
+          </article>
+          <article class="card">
+            <img src="images/sushi.svg" alt="Sushi World restaurant banner" />
+            <div class="card-body">
+              <h3>Sushi World</h3>
+              <p>Japanese • 35–45 mins • ★ 4.8</p>
+              <a class="btn ghost" href="#">View menu</a>
+            </div>
+          </article>
+          <article class="card">
+            <img src="images/spice.svg" alt="Spice Route restaurant banner" />
+            <div class="card-body">
+              <h3>Spice Route</h3>
+              <p>Indian • 25–35 mins • ★ 4.6</p>
+              <a class="btn ghost" href="#">View menu</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+   
+    <section id="offers" class="section promos" aria-labelledby="offer-title">
+      <div class="container">
+        <h2 id="offer-title">Promo Offers</h2>
+        <div class="promo-grid">
+          <article class="promo">
+            <h3>Get 50% OFF on your first order</h3>
+            <p>Use code <strong>WELCOME50</strong> at checkout.</p>
+          </article>
+          <article class="promo">
+            <h3>Free delivery on orders above ₹299</h3>
+            <p>Valid every weekend across all restaurants.</p>
+          </article>
+          <article class="promo">
+            <h3>Buy 1 Get 1 Free on Fridays</h3>
+            <p>Applicable on selected menu items.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+   
+    <section id="testimonials" class="section testimonials" aria-labelledby="test-title">
+      <div class="container">
+        <h2 id="test-title">What Our Customers Say</h2>
+        <div class="testimonial-grid">
+          <figure class="testimonial">
+            <img src="images/avatar1.svg" alt="Photo of customer Priya S." />
+            <blockquote>
+              “Foodie made ordering food so easy! The delivery was quick and the meal was hot.”
+            </blockquote>
+            <figcaption>Priya S.</figcaption>
+          </figure>
+          <figure class="testimonial">
+            <img src="images/avatar2.svg" alt="Photo of customer James L." />
+            <blockquote>
+              “Great selection and beautiful UI. Love the promo deals!”
+            </blockquote>
+            <figcaption>James L.</figcaption>
+          </figure>
+          <figure class="testimonial">
+            <img src="images/avatar3.svg" alt="Photo of customer Ankit R." />
+            <blockquote>
+              “Works perfectly on my phone and laptop. Clean and responsive.”
+            </blockquote>
+            <figcaption>Ankit R.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    
+    <section id="contact" class="section contact" aria-labelledby="contact-title">
+      <div class="container">
+        <h2 id="contact-title">Create an account</h2>
+        <p>Sign up to save your address, track orders, and unlock offers.</p>
+        <form class="form" action="#" method="post">
+          <div class="form-row">
+            <label for="name">Full Name</label>
+            <input id="name" name="name" type="text" placeholder="Enter your name" required />
+          </div>
+          <div class="form-row">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" placeholder="you@example.com" required />
+          </div>
+          <div class="form-row">
+            <label for="phone">Phone</label>
+            <input id="phone" name="phone" type="tel" placeholder="98765 43210" />
+          </div>
+          <div class="form-row">
+            <label for="city">City</label>
+            <input id="city" name="city" type="text" placeholder="e.g., Bhopal" />
+          </div>
+          <div class="form-row full">
+            <label for="message">Any note</label>
+            <textarea id="message" name="message" rows="4" placeholder="Optional"></textarea>
+          </div>
+          <button class="btn solid" type="submit">Create account</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <section>
+        <h3>Foodie</h3>
+        <p>© <span id="year"></span> Foodie. All rights reserved.</p>
+      </section>
+      <section aria-label="Footer links">
+        <ul class="footer-links">
+          <li><a href="#categories">Categories</a></li>
+          <li><a href="#restaurants">Restaurants</a></li>
+          <li><a href="#offers">Offers</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </section>
+      <section aria-label="Social links">
+        <div class="social">
+          <a aria-label="Twitter" href="#"><svg viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                d="M8 19c7 0 11-6 11-11v-1A8 8 0 0 0 21 4a8 8 0 0 1-2.3.6A4 4 0 0 0 20 3a8 8 0 0 1-2.6 1A4 4 0 0 0 9 8a11 11 0 0 1-8-4s-4 9 5 13a12 12 0 0 1-7 2c9 5 20 0 20-11a4 4 0 0 0 0-.7A7 7 0 0 0 22 6a8 8 0 0 1-2 .5A4 4 0 0 0 8 9">
+              </path>
+            </svg></a>
+          <a aria-label="Instagram" href="#"><svg viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3H7zm5 3a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm6-1a1 1 0 1 1 0 2 1 1 0 0 1 0-2z">
+              </path>
+            </svg></a>
+        </div>
+      </section>
+    </div>
+  </footer>
+
+  <script>
+    
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+
+</html>
